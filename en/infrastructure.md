@@ -4,6 +4,9 @@
 
 I specialize in infrastructure design built on three pillars: **low maintenance**, **high availability**, and **cost optimization**. Rather than treating infrastructure costs as mere expenses, I view them as **sustainable operational costs directly impacting product profitability**, architecting optimal solutions tailored to each business growth stage.
 
+<img src="../images/analyze_app_infra.png">
+High-level architecture for a real-time DeFi data analytics platform using GCP.
+
 ## Database
 
 - **PostgreSQL**: Primary relational database. Leverages transactional processing and advanced query performance.
